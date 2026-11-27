@@ -1,3 +1,7 @@
+# Object files
 *.o
 *.swp
+
+# Main game executable
+game
 
